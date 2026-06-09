@@ -4,6 +4,14 @@ The idea for this tool arose from the decision to create endpoints on the FiveM 
 
 FXSDebug is designed as a suite of debugging tools. Currently, we have the State Bags viewer, but as new endpoints are added, we will add them as new tabs.
 
+<table>
+    <tr>
+        <td><img alt="image" src="https://github.com/user-attachments/assets/3dc1bf70-47ee-4eb5-9211-b97ee776f2c7" /></td>
+        <td><img alt="image" src="https://github.com/user-attachments/assets/1542b69a-7d28-40c3-9368-337306da2f64" /></td>
+    </tr>
+</table>
+
+
 ## State Bags
 
 The State Bags viewer connects to a running server via HTTP and polls `/statebags.json` every second.
