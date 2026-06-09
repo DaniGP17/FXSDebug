@@ -6,8 +6,8 @@ FXSDebug is designed as a suite of debugging tools. Currently, we have the State
 
 <table>
     <tr>
-        <td><img alt="image" src="https://github.com/user-attachments/assets/3dc1bf70-47ee-4eb5-9211-b97ee776f2c7" /></td>
-        <td><img alt="image" src="https://github.com/user-attachments/assets/1542b69a-7d28-40c3-9368-337306da2f64" /></td>
+        <td><img width="1307" height="810" alt="image" src="https://github.com/user-attachments/assets/e105b027-8207-47a0-9eab-f91dd352f7bd" /></td>
+        <td><img width="1302" height="809" alt="image" src="https://github.com/user-attachments/assets/7d0595e8-d4c2-4903-996a-d543e51bb280" /></td>
     </tr>
 </table>
 
